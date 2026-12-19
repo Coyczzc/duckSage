@@ -1,5 +1,4 @@
 <div align="center">
-  <img src="AppScope/resources/base/media/app_icon.png" width="112" alt="鸭先知应用图标" />
   <h1>鸭先知 · DuckSage</h1>
   <p>鸿蒙原生网盘搜索与光鸭云盘转存助手</p>
   <p>
